@@ -31,7 +31,7 @@ export default function ReservePage({
         method: "POST",
       }
     )
-
+//code
     const data = await res.json()
 
     if (res.status === 410) {
