@@ -23,7 +23,7 @@ export default function ReservePage({
 
     return () => clearInterval(interval)
   }, [])
-
+//print
   async function confirm() {
     const res = await fetch(
       `/api/reservations/${id}/confirm`,
@@ -38,7 +38,7 @@ export default function ReservePage({
       alert(data.error)
       return
     }
-
+  
     alert("🎉 Purchase confirmed")
     window.location.href = "/"
   }
