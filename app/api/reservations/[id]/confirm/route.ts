@@ -1,6 +1,6 @@
 import { reservations, products } from "@/lib/store"
 import { NextResponse } from "next/server"
-
+//routelogic
 export async function POST(
   req: Request,
   { params }: { params: { id: string } }
